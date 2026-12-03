@@ -8,7 +8,7 @@ Entry for the make.fun bounty **Adulthood, Reviewed in One Sentence** — one se
 
 ## The review
 
-> Would not buy again: adulthood's free trial ended at eighteen, and now every month charges me for existing.
+> Would not buy again: I can finally have cake for dinner, but I'm too tired, and it costs eleven dollars.
 
 18 words, 107 characters, one line.
 
